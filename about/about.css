@@ -51,10 +51,12 @@
   max-width: 27rem;
   margin: 0;
   justify-self: end;
+  align-self: end;
 }
 .about-portrait img {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
 }
